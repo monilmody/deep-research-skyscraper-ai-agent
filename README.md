@@ -65,6 +65,7 @@ Installation
 
 # Clone the repository
 git clone https://github.com/yourusername/skyscraper-research-system.git
+
 cd skyscraper-research-system
 
 # Install dependencies
@@ -74,20 +75,24 @@ pip install -r requirements.txt
 cp .env.example .env
 # Edit .env with your API keys
 Environment Configuration
-env
+
 OPENAI_API_KEY=your_openai_api_key_here
+
 SENDGRID_API_KEY=your_sendgrid_api_key_here
 
 Running the Application
+
 python app.py
+
 The system will launch a Gradio web interface accessible at http://localhost:7860
 
-🔍 How It Works
+# 🔍 How It Works
 Research Pipeline Architecture
-text
+
 User Query → Category Detection → Search Planning → Web Research → 
 Report Synthesis → Email Delivery → User Interface
 Agent Responsibilities
+
 Planner Agent (planner_agent.py)
 
 Analyzes user query complexity
@@ -120,7 +125,7 @@ Delivers via SendGrid API
 
 Provides delivery confirmation
 
-Response Tuning System
+Response Tuning System - 
 The system includes specialized templates for:
 
 Environmental Impact Analysis: Focus on sustainability and carbon footprint
@@ -131,36 +136,42 @@ Engineering Breakthroughs: Structural innovations and materials science
 
 General Research: Comprehensive multi-domain analysis
 
-📊 Performance Characteristics
+# 📊 Performance Characteristics
 Aspect	Performance Metric
+
 Research Depth	5+ targeted searches per query
+
 Report Length	1000+ words, 5-10 pages
+
 Processing Time	Real-time with progress updates
+
 Search Results	Concise 2-3 paragraph summaries
+
 Email Delivery	Professional HTML formatting
-🎯 Use Cases
-Academic Research
+
+# 🎯 Use Cases
+Academic Research - 
 Comparative analysis of architectural styles
 
 Historical development trends in skyscraper design
 
 Sustainability metrics across building types
 
-Professional Consultation
+Professional Consultation - 
 Material selection analysis for specific environments
 
 Regulatory compliance research for new developments
 
 Risk assessment for seismic or high-wind zones
 
-Educational Applications
+Educational Applications - 
 Automated research for architectural students
 
 Case study generation for urban planning courses
 
 Technical documentation for engineering programs
 
-🔧 Configuration Options
+🔧 Configuration Options - 
 Customizing Research Parameters
 
 # Modify the number of searches per query
@@ -179,8 +190,8 @@ RESPONSE_TEMPLATES["new_category"] = {
     "patterns": [r"your.*regex.*patterns"],
     "guidance": "Specific research focus for this category"
 }
-📁 Project Structure
 
+# 📁 Project Structure
 skyscraper-research-system/
 ├── app.py                    # Main application with Gradio interface
 ├── research_manager.py       # Orchestrates the multi-agent workflow
@@ -192,7 +203,7 @@ skyscraper-research-system/
 ├── .env.example             # Environment template
 └── README.md               # This document
 
-🔒 Security Considerations
+# 🔒 Security Considerations
 API Key Management: All keys stored in environment variables
 
 Email Verification: Uses verified SendGrid sender addresses
@@ -201,7 +212,7 @@ Input Sanitization: Query processing includes basic validation
 
 Rate Limiting: Built-in controls for API usage
 
-🤝 Contributing
+# 🤝 Contributing
 We welcome contributions in several areas:
 
 Areas for Enhancement
@@ -222,7 +233,7 @@ Submit a pull request with detailed description
 
 Ensure all tests pass
 
-🙏 Acknowledgments
+# 🙏 Acknowledgments
 OpenAI for the Agents SDK and GPT models
 
 SendGrid for reliable email delivery infrastructure
