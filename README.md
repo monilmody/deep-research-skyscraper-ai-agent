@@ -1,10 +1,10 @@
-SkyScraper Research Intelligence System
+# SkyScraper Research Intelligence System
 
-Overview
+# Overview
 
 A sophisticated AI-powered research platform that automates deep analysis of skyscraper architecture, engineering, and urban impact. Leveraging OpenAI's Agents SDK with specialized AI researchers, web search capabilities, and automated reporting workflows to deliver comprehensive architectural research with minimal human intervention.
 
-✨ Core Features
+# ✨ Core Features
 
 Multi-Agent Research Pipeline
 
@@ -30,7 +30,7 @@ Executive Summaries: 2-3 sentence concise overviews of findings
 
 Follow-up Questions: Suggested topics for deeper research exploration
 
-🛠️ Technology Stack
+# 🛠️ Technology Stack
 AI & ML
 OpenAI Agents SDK: Core multi-agent orchestration
 
@@ -52,7 +52,7 @@ Pydantic: Data validation and settings management
 
 dotenv: Environment configuration management
 
-🚀 Quick Start
+# 🚀 Quick Start
 Prerequisites
 
 python>=3.8
