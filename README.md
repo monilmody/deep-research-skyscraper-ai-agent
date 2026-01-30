@@ -1,10 +1,13 @@
-#SkyScraper Research Intelligence System
+SkyScraper Research Intelligence System
 
-##Overview
+Overview
+
 A sophisticated AI-powered research platform that automates deep analysis of skyscraper architecture, engineering, and urban impact. Leveraging OpenAI's Agents SDK with specialized AI researchers, web search capabilities, and automated reporting workflows to deliver comprehensive architectural research with minimal human intervention.
 
 ✨ Core Features
+
 Multi-Agent Research Pipeline
+
 Planner Agent: Strategically plans 5 targeted web searches based on query analysis
 
 Search Agent: Executes web searches and generates concise 2-3 paragraph summaries
